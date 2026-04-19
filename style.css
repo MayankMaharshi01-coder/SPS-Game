@@ -1,0 +1,66 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+
+h1{
+  background-color: black;
+  color: white;
+  text-align: center;
+  height: 70px;
+  line-height: 70px;
+}
+
+.options{
+  display: flex;
+  justify-content: center;
+  margin-top: 150px;
+}
+
+.scores{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 300px;
+  margin-top: 60px;
+}
+
+h3{
+  font-size: 40px;
+  text-align: center;
+}
+
+p{
+  font-size: 30px;
+}
+
+.option{
+  width: 300px;
+}
+
+img:hover{
+  cursor: pointer;
+  opacity: 0.8;
+}
+
+.result{
+  font-size: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: auto;
+  margin-top: 150px;
+  background-color: black;
+  color: white;
+  height: 60px;
+  border-radius: 10px;
+  max-width: fit-content;
+  padding: 0px 50px;
+}
+
+img{
+  min-width: 250px;
+  max-width: 250px;
+  border-radius: 50%;
+  object-fit: cover;
+}
